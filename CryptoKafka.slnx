@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AlertConsumer/AlertConsumer.csproj" />
+    <Project Path="src/ProducerService/ProducerService.csproj" />
+  </Folder>
+</Solution>
